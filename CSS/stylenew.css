@@ -1,0 +1,90 @@
+h1,h2{
+color:blue;
+font-size: 24px;
+}
+
+/*  id selector */
+#mm,#country,#thai,#indo,#family{
+
+    color: blue;
+    font-size: 20px;
+}
+
+/* class selector */
+.phone{
+    color:green;
+
+}
+
+.fontlg{
+
+    font-size: 30px;
+}
+
+/* text alignment */
+.textalign{
+    text-align: center;
+    text-align: left;
+    text-align: right;
+    text-align: justify;
+}
+
+.underline{
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: overline;
+}
+/* remove underline below link */
+a{
+    text-decoration: none;
+}
+/* letter spacing */
+.letterspacing{
+    letter-spacing: 2px;
+    line-height: 2;
+    line-height: 30px;
+    line-height:200%;
+}
+
+.textshadow{
+    
+    /* horizontal vertical blur color (h v b c) */
+    text-shadow: -5px -5px 3px red;
+}
+
+/* border style */
+.bdstyle1{
+ border-style:solid;
+}
+
+.bdstyle2{
+   border-style: double; 
+}
+
+.bdstyle3{
+    border-style: dotted;
+}
+
+.bdstyle4{
+    border-style: dashed;
+}
+
+.bdstyle5{
+    border-style: inset;
+}
+
+.bdstyle6{
+    border-style: outset;
+}
+
+.bdstyle7{
+    border-style: solid;
+}
+
+/* box design */
+.boxdesign{
+    width: 100px;
+    height: 200px;
+    /* b s c border style color */
+    border:30px dashed red;
+}

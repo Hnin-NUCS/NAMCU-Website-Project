@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing my site</title>
+</head>
+<body>
+  <form action="" method="" enctype="multipart/form-data">
+    <label for="firstname">First Name</label>
+    <input type="text" name="firstname"id="firstname" class="" placeholder="Enter your first name" autofocus autocomplete="off" value="Kyaw" readonly >
+     
+    <br><br>
+    <label for="lastname">Last Name</label>
+    <input type="text" name="lastname"id="lastname" class="" placeholder="Enter your last name"  maxlength="10" minlength="3" value="Kyaw">
+    
+    <br><br>
+    <label for="age">Age </label>
+    <input type="number" name="age"id="age" class="" placeholder="Enter your age " required min="20" max="60">
+    
+    <br><br>
+    <label for="email">Email </label>
+    <input type="email" name="email"id="email" class="" placeholder="Enter your email " >
+    
+    <br><br>
+    <label for="password">Password </label>
+    <input type="password" name="password"id="password" class="" placeholder="Enter your password " >
+    
+    <br><br>
+    <label>Gender</label>
+    <input type="radio" name="gender" id="genderm" value="0"  class=""checked><label for="genderm">Male</label>
+    <input type="radio" name="gender" id="genderf" value="1"  class=""><label for="genderf">Female</label>
+    <input type="radio" name="gender" id="gendero" value="2"  class=""><label for="gendero">Other</label>
+     
+    <br><br>
+    <label>Fruit</label>
+    <input type="radio" name="fruit" id="fruita" value="0" class="" checked><label for="fruita">Apple</label>
+    <input type="radio" name="fruit" id="fruito" value="1" class=""><label for="fruito">Orange</label>
+    <input type="radio" name="fruit" id="fruitp" value="2" class=""><label for="fruitp">Pineapple</label>
+    
+    <br><br>
+    <label>Colour</label>
+    <input type="checkbox" name="favcolor" id="favrd" value="0" class="" checked><label for="favrd">Red</label>
+    <input type="checkbox" name="favcolor" id="favgr" value="1" class=""checked><label for="favgr">Green</label>
+    <input type="checkbox" name="favcolor" id="favbl" value="2" class=""><label for="favbl">Blue</label>
+    <input type="checkbox" name="favcolor" id="favbl" value="3" class=""><label for="favwh">White</label>
+    
+    <br><br>
+    <label for="country">Citizens</label>
+    <select name="country" id="country" class="">
+        <option selected disabled>Choose a Country</option>
+        <option value="mm">Myanmar</option>
+        <option value="sg">Singpore</option>
+        <option value="th">Thailand</option>
+        <option value="us">US</option>
+        <option value="jp">Japan</option>
+        <option value="ma">Malaysia</option>
+    </select>
+    
+    <br><br>
+    <label for="role">Roles</label>
+    <select name="role" id="role" class="" multiple>
+        <option value="1">Manager</option>
+        <option value="2">Assistant manager</option>
+        <option value="3">CEO</option>
+        <option value="4">Office staff</option>
+        <option value="5">Accountant</option>
+        <option value="6">General Worker</option>
+    </select>
+    
+    <br><br>
+    <label for="date">Date of Birth</label>
+    <input type="date" name="date" id="date" class="">
+    
+    <br><br>
+    <label for="booking">Booking Time</label>
+    <input type="time" name="booking" id="booking" class="">
+    
+    <br><br>
+    <label for="apt">Appointment</label>
+    <input type="datetime-local" name="apt" id="apt" class="">
+
+     <br><br>
+    <label for="volume">Volume</label>
+    <input type="range" name="volume" id="volume" class="" min="0" max="1000" value="70">
+    
+    <br><br>
+    <label for="nrc">NRC</label>
+    <input type="file" name="nrc[]" id="nrc" class="" accept="image/*" multiple caputre="user" > 
+
+     <br><br>
+    <label for="vdo">Video</label>
+    <input type="file" name="vdo[]" id="vdo" class="" accept="video/*" multiple capture="environment" > 
+   
+    <br><br>
+    <label for="bio">Biography</label>
+    <textarea name="bio" id="bio" class="" rows="10" placeholder="Enter your bio"></textarea>
+    
+    <br><br>
+    <input type="text" name="lat" id="lat" class="" hidden >
+    <input type="hidden" name="lan" id="lan" class="" hidden >
+    
+    <input type="reset" name="reset" id="reset" class="" value="cancel">
+    <input type="button" name="login" id="login" class="" value="Login">
+    <input type="submit" name="signin" id="signin" class="" value="Signin">
+
+    <button type="reset" name="reset" id="reset" class="">Cancel</button>
+    <button type="button" name="register" id="register" class="">Register</button>
+    <button type="submit" name="signin" id="signin" class="">Signip</button>
+</form>
+</body>
+</html>
